@@ -179,8 +179,8 @@ export const moreWork: WorkItem[] = [
       {
         h: { en: 'Safe by design', es: 'Seguro por diseño' },
         text: {
-          en: 'Every card runs in its own git worktree. Every session has a deny list for commands such as git push, rm, curl, sudo, reset, merge and rebase; Claude sessions also run with an allow list. A separate review answers with a JSON verdict, and only the repos I list are merged to main, after tests and never with --force. A session that lacks information asks on the card instead of guessing.',
-          es: 'Cada tarjeta corre en su propio worktree de git. Todas las sesiones tienen una lista de comandos denegados, como git push, rm, curl, sudo, reset, merge y rebase; las de Claude además usan una lista de permitidos. Una revisión aparte responde con un veredicto JSON y solo los repos que yo elijo se integran en main, tras los tests y nunca con --force. Si a la sesión le falta información, pregunta en la tarjeta en lugar de adivinar.',
+          en: 'Every card runs in its own git worktree. Built-in agents run with a deny list for commands such as git push, rm, curl, sudo, reset, merge and rebase; some add an allow list on top. A separate review answers with a JSON verdict, and only the repos I list are merged to main, after tests and never with --force. A session that lacks information asks on the card instead of guessing.',
+          es: 'Cada tarjeta corre en su propio worktree de git. Los agentes integrados corren con una lista de comandos denegados, como git push, rm, curl, sudo, reset, merge y rebase; algunos añaden además una lista de permitidos. Una revisión aparte responde con un veredicto JSON y solo los repos que yo elijo se integran en main, tras los tests y nunca con --force. Si a la sesión le falta información, pregunta en la tarjeta en lugar de adivinar.',
         },
       },
       {
